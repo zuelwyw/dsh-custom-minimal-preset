@@ -1,0 +1,35 @@
+{
+  "name": "@local/dsh-custom-minimal-preset",
+  "version": "1.0.0",
+  "description": "固定极简提示词与工具白名单的 DSH Agent 预设。",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.2"
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "icon": "./icon.svg"
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Custom minimal mode",
+    "description": "Only tools on this preset's fixed whitelist are available, and only when they are actually registered; tools outside the whitelist—including ones added later—never enter model requests, while available whitelisted tools sync automatically as registrations change. Unlike the built-in minimal preset, which only swaps the prompt and still inherits every host tool, this mode actually limits each session's tool surface. To include a new tool later, you must manually edit this preset's tool list."
+  }
+}
